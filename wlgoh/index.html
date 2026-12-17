@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gallant Digital Business Card</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#ed1c24;--ink:#414042;--mute:#7f8083;--line:#d1d3d4;--bg:#ededee;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,"Segoe UI",sans-serif}
+main{max-width:440px;margin:auto;background:var(--card);min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
+header{background:url(img/bg.jpg) center/cover #fff;color:#4a4b4d;padding:0 28px 28px}
+header img{width:90px;display:block;margin:0 auto 24px}h1{margin:0;font-size:30px;line-height:1.05;text-transform:uppercase}header p{margin:6px 0 0}
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:16px}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+.btn{border:1px solid var(--line);background:none;border-radius:10px;padding:10px 4px;text-align:center;font-weight:600}
+.save{display:block;width:calc(100% - 32px);margin:0 16px;background:var(--red);border-color:var(--red);color:#fff;padding:14px}
+nav{display:flex;position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);margin-top:16px}
+nav a{flex:1;text-align:center;padding:13px 0;color:var(--mute);border-bottom:3px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--red);font-weight:700}
+section{padding:20px}h2{font-size:18px;margin:0 0 10px}
+.row{display:block;padding:11px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.row small{display:block;color:var(--mute)}
+.bro{display:grid;grid-template-columns:84px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.bro img{width:100%;border:1px solid var(--line)}.bro b{display:block}.bro div div{display:flex;gap:8px;margin-top:10px}.bro .btn{padding:5px 14px}
+footer{background:var(--red);color:#fff;padding:28px}footer b{font-size:28px;line-height:.95;display:block}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+main{background:#fff url(img/swoosh.svg) top center/100% auto no-repeat}
+header{background:none;padding:44px 0 6px 40px;position:relative;color:var(--ink)}header img{position:absolute;right:0;top:24px;width:104px;margin:0}
+h1{font-size:23px;padding-right:110px}header i{font-size:12px;color:var(--mute)}header p{color:var(--mute);font-size:13px}
+.acts{grid-template-columns:1fr 1.6fr 1fr;padding:18px 40px 16px}.btn{background:#fff}.save{width:calc(100% - 94px);margin:0 47px;background:var(--red);border-radius:14px}
+nav{background:rgba(255,255,255,.6);backdrop-filter:blur(8px);margin:18px 40px 0}section{padding:18px 40px 28px}footer{padding:18px 40px}footer b{font-size:22px;margin:6px 0}footer p{margin:0;font-size:12px}footer a{font-size:12px}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bro{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;padding:0}
+.cov{background:#f1f2f2;padding:16px 22px 22px;position:relative}.cov img{display:block;width:100%;aspect-ratio:210/297;object-fit:cover;border:0;box-shadow:-3px 0 0 #fff,5px 7px 14px rgba(0,0,0,.25)}
+.ico{position:absolute;right:10px;bottom:6px;width:38px;height:38px;border-radius:50%;background:var(--red);border:3px solid #fff;display:grid;place-items:center}
+.ico svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bro .txt{display:flex;flex-direction:column;flex:1;padding:10px;font-size:14px}.txt b{line-height:1.2}.txt small{color:var(--mute)}
+.bro .txt div{margin-top:auto;padding-top:8px;display:flex;gap:6px}.bro .btn{flex:1;padding:6px 0;font-size:13px}
+.acts .ib{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;font-size:13px}
+.ib i{width:52px;height:52px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
+.ib svg{width:24px;height:24px;fill:none;stroke:#6d6e71;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.acts{grid-template-columns:repeat(3,1fr)}
+</style></head><body><main>
+<header><img src="img/logo.png" alt="Gallant"><h1 id="name"></h1><i id="note"></i><p id="role"></p></header>
+<div class="acts"><a class="ib" id="call"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg></i><span>Call</span></a><a class="ib" id="wa"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.700-5A9 9 0 118 19.300zM9 8c-1 3 3 7 7 7l1-2-2.500-1-1 1c-1.500-.5-2.500-1.500-3-3l1-1-1-2.500z"/></svg></i><span>WhatsApp</span></a><button class="ib" id="share"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a3 3 0 100-6 3 3 0 000 6zM6 15a3 3 0 100-6 3 3 0 000 6zM18 22a3 3 0 100-6 3 3 0 000 6zM8.600 10.500l6.800-4M8.600 13.500l6.800 4"/></svg></i><span>Share</span></button></div>
+<button class="btn save" id="save">Save contact</button>
+<nav><a href="#contact">Contact</a><a href="#company">Company info.</a><a href="#brochures">Catalogue</a></nav>
+<section id="contact"><div id="rows"></div></section>
+<section id="company"><h2>Gallant Worldwide Sdn. Bhd.</h2>
+<p>A Malaysian protective coatings manufacturer, established in 2007 and ISO 9001:2015 certified.</p>
+<h2>What we make</h2>
+<p class="row"><b>Industrial coatings (OEM)</b><small>Custom-made OEM coatings, formulated to your product and production requirements.</small></p>
+<p class="row"><b>Protective coatings</b><small>Long-lasting protection for construction and maintenance.</small></p>
+<p class="row"><b>Floor coatings</b><small>For heavy traffic, chemical exposure and mechanical wear.</small></p>
+<p class="row"><b>Marine coatings</b><small>Including anti-fouling hull protection.</small></p></section>
+<section id="brochures"><h2>Catalogue</h2><div id="list"></div></section>
+<footer><a href="https://gallantpaint.com/">gallantpaint.com</a><b>PROTECTING<br>WHAT MATTERS</b><p>PROTECTIVE | LINING | FLOORING</p></footer>
+</main>
+<script>
+// Add staff here. Their link is index.html?p=key
+const PEOPLE={
+ goh:{name:"Goh Wen Loong",note:"(he/him)",role:"Managing Director",email:"wlgoh@gallantworldwide.com",mobile:"+60123379076"}
+};
+const B=[["company-profile","Company Profile","1.1 MB"],["protective-coatings","Protective Coatings","1.4 MB"],["iso12944","ISO 12944 Guide","0.8 MB"],["tank-linings","Tank Linings & Coatings","1.3 MB"],["infrastructure","Galvacoat Series","0.5 MB"],["flooring","Flooring Collections","1.2 MB"],["road-marking","Road Marking","0.6 MB"]];
+const MAP="https://maps.app.goo.gl/kdmUGNo8Z9LWk7Q69",ADDR="No. 14 & 16, Jalan Nilam 1/7, Taman Perindustrian Teknologi Tinggi Subang, 47500 Subang Jaya, Selangor";
+const $=i=>document.getElementById(i),p=PEOPLE[new URLSearchParams(location.search).get("p")]||PEOPLE.goh,url=location.href.split("#")[0];
+document.title=p.name+" | Gallant";$("name").textContent=p.name;$("note").textContent=p.note;$("role").textContent=p.role;
+$("call").href="tel:"+p.mobile;$("wa").href="https://wa.me/"+p.mobile.slice(1);
+$("rows").innerHTML=[["Mobile",p.mobile,"tel:"+p.mobile],["Email",p.email,"mailto:"+p.email],["Office","+603 5631 9530","tel:+60356319530"],["Company WhatsApp","+6012 337 9587","https://wa.me/60123379587"],["Address",ADDR,MAP]].map(r=>`<a class="row" href="${r[2]}"><small>${r[0]}</small>${r[1]}</a>`).join("");
+const I={"company-profile":"M4 21V5l8-2v18M12 9l8 2v10M2 21h20M7 8h2M7 12h2M7 16h2","protective-coatings":"M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5","iso12944":"M12 3a6 6 0 100 12 6 6 0 000-12zM9 14l-2 7 5-3 5 3-2-7","tank-linings":"M5 6c0-4 14-4 14 0v12c0 4-14 4-14 0zM5 6c0 4 14 4 14 0","infrastructure":"M2 18h20M6 18V5M18 18V5M2 13c3 0 4-5 4-8 2 8 10 8 12 0 0 3 1 8 4 8","flooring":"M12 3l10 5-10 5L2 8zM2 13l10 5 10-5","road-marking":"M8 3L3 21M16 3l5 18M12 4v3M12 11v3M12 18v3"};
+$("list").innerHTML=B.map(b=>`<div class="bro"><div class="cov"><img src="brochures/${b[0]}.jpg" alt="" loading="lazy"><span class="ico"><svg viewBox="0 0 24 24"><path d="${I[b[0]]}"/></svg></span></div><div class="txt"><b>${b[1]}</b><small>PDF, ${b[2]}</small><div><a class="btn" href="brochures/${b[0]}.pdf" target="_blank">View</a><a class="btn" href="brochures/${b[0]}.pdf" download="Gallant-${b[0]}.pdf">Save</a></div></div></div>`).join("");
+$("save").onclick=()=>{location.href=(PEOPLE[new URLSearchParams(location.search).get("p")]?new URLSearchParams(location.search).get("p"):"goh")+".vcf"};
+$("share").onclick=async()=>{try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);$("share").lastChild.textContent="Copied"}}catch(e){}};
+function tab(){const t=["company","brochures"].includes(location.hash.slice(1))?location.hash.slice(1):"contact";document.querySelectorAll("section").forEach(s=>s.hidden=s.id!==t);document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+t?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+onhashchange=tab;tab();
+</script></body></html>
